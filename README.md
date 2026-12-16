@@ -16,9 +16,8 @@ assets/        stylesheets, scripts and self-hosted fonts (site.css and site.js 
 favicon.svg
 ```
 
-It is a plain static site: HTML, CSS and a little JavaScript, with no build step and no
-dependencies. Everything is readable without JavaScript; the script only adds conveniences such as
-search, the contents list, the phone menu and the light/dark switch. The look matches the ArabDev app.
+The static pages use local Bootstrap 3.4.1 and jQuery assets. No build step is required.
+The text remains readable without JavaScript. The 1.5 entry is a draft for review.
 
 ## Deploying
 
